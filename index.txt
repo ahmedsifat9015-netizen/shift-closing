@@ -193,20 +193,25 @@ function parse(text){var r={};text.split(/\n/).forEach(function(L){var low=L.toL
  if(!k||r[k])return;var tk=L.trim().split(/\s+/);
  for(var i=tk.length-1;i>=0;i--){var z=tk[i].replace(/[Oo]/g,"0").replace(/[lI|]/g,"1").replace(/S/g,"5").replace(/B/g,"8").replace(/[,.]/g,"");if(/^\d{4,8}$/.test(z)){r[k]=+z;break}}});return r}
 function good(r){return r.c1&&r.c2&&r.c3&&r.c1>=r.c2&&r.c2>=r.c3&&(r.c1-r.c3)<r.c1*0.2}
-function near(a,b){return K.every(function(k){return Math.abs(a[k]-b[k])<=Math.max(150,a[k]*0.0005)})}
+function near(a,b){var dt=Math.abs(b.ts-a.ts)/1000,tol=20*dt+30;return K.every(function(k){return Math.abs(a[k]-b[k])<=tol})}
 function showDet(r){lastDet=r;$("det").innerHTML=["n1","n2","n3"].map(function(n,i){var v=r[K[i]];return"<div><span>"+t(n)+"</span><b>"+(v!=null?fmt(v):"…")+"</b></div>"}).join("")}
 function loadOcr(){return new Promise(function(ok,no){if(window.Tesseract)return ok();var s=document.createElement("script");s.src="tesseract/tesseract.min.js";
  s.onload=ok;s.onerror=function(){cam.local=false;var s2=document.createElement("script");s2.src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js";s2.onload=ok;s2.onerror=no;document.head.appendChild(s2)};document.head.appendChild(s)})}
 function getW(){if(!cam.w)cam.w=(async function(){await loadOcr();var w;
  try{w=cam.local?await Tesseract.createWorker("eng",1,{workerPath:"tesseract/worker.min.js",corePath:"tesseract/core",langPath:"tesseract/lang",workerBlobURL:false,gzip:true}):await Tesseract.createWorker("eng")}catch(e){w=await Tesseract.createWorker("eng")}
- await w.setParameters({tessedit_pageseg_mode:"6"});return w})();return cam.w}
-function frame(src,sw,sh){var s=Math.min(1,1100/sw),c=document.createElement("canvas");c.width=Math.round(sw*s);c.height=Math.round(sh*s);var x=c.getContext("2d");x.filter="grayscale(1) contrast(1.4)";x.drawImage(src,0,0,c.width,c.height);return c}
+ await w.setParameters({tessedit_pageseg_mode:"4"});return w})();return cam.w}
+function flat(d,w,h){var n=w*h,v=new Uint8Array(n),t=new Uint8Array(n),b=new Uint8Array(n),R=15,i,x,y,j,a,e,m,o;
+ for(i=0;i<n;i++){var r=d[i*4],g=d[i*4+1],bl=d[i*4+2];v[i]=r>g?(r>bl?r:bl):(g>bl?g:bl)}
+ for(y=0;y<h;y++){o=y*w;for(x=0;x<w;x++){a=x-R<0?0:x-R;e=x+R>=w?w-1:x+R;m=0;for(j=a;j<=e;j++)if(v[o+j]>m)m=v[o+j];t[o+x]=m}}
+ for(x=0;x<w;x++){for(y=0;y<h;y++){a=y-R<0?0:y-R;e=y+R>=h?h-1:y+R;m=0;for(j=a;j<=e;j++)if(t[j*w+x]>m)m=t[j*w+x];b[y*w+x]=m}}
+ for(i=0;i<n;i++){var q=Math.round(v[i]*255/(b[i]||1));if(q>255)q=255;d[i*4]=d[i*4+1]=d[i*4+2]=q;d[i*4+3]=255}}
+function frame(src,sw,sh){var s=Math.min(1,1100/sw),w=Math.round(sw*s),h=Math.round(sh*s),c=document.createElement("canvas");c.width=w;c.height=h;var x=c.getContext("2d",{willReadFrequently:true});x.drawImage(src,0,0,w,h);var im=x.getImageData(0,0,w,h);flat(im.data,w,h);x.putImageData(im,0,0);return c}
 async function ocr(cv){var w=await getW();return (await w.recognize(cv)).data.text}
 function stopCam(){cam.run=false;if(cam.stream){cam.stream.getTracks().forEach(function(x){x.stop()});cam.stream=null}$("cam").classList.remove("on")}
 function accept(r){K.forEach(function(k){if(r[k]!=null)$(k).value=r[k]});var pe=!$("zero").checked&&!$("p1").value;stopCam();calc();
  $("camNote").innerHTML='<div class="msg ok">'+t("camok")+(pe?"<br>"+t("prevask"):"")+"</div>";if(pe)$("p1").focus()}
 async function loop(){cam.prev=null;cam.fails=0;$("st").textContent=t("s_load");
- while(cam.run){try{var v=$("vid");if(v.videoWidth){var r=parse(await ocr(frame(v,v.videoWidth,v.videoHeight)));if(!cam.run)return;showDet(r);
+ while(cam.run){try{var v=$("vid");if(v.videoWidth){var fr=frame(v,v.videoWidth,v.videoHeight),ts=Date.now(),r=parse(await ocr(fr));r.ts=ts;if(!cam.run)return;showDet(r);
  if(good(r)){if(cam.prev&&near(cam.prev,r)){accept(r);return}cam.prev=r;cam.fails=0;$("st").textContent=t("s_hold")}
  else{cam.prev=null;$("st").textContent=++cam.fails>6?t("s_hard"):t("s_scan")}}}
  catch(e){$("st").textContent=t("s_ocr");cam.w=null;cam.run=false;return}
