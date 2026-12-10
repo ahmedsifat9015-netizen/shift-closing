@@ -124,8 +124,8 @@ input[type=text]{background:var(--in)}
 <script>
 (function(){
 var bn="০১২৩৪৫৬৭৮৯",lang="en",$=function(i){return document.getElementById(i)};
-var L={en:{title:"Shift Closing Report- Blowing",prev:"Previous shift last counters",zero:"Tick if counters start from 00✅",n1:"Preform quantity",n2:"Blowed preform quantity",n3:"Into filler machine bottle quantity",cur:"Our shift last counters",cam:"📷 Read counters with camera",exl:"Extra count (optional, added to all 3 counters)",exc:"Other number",res:"Result",r1:"Blowing Bottle",r2:"Bottle Reject",r3:"Preform Reject",r4:"Preform Used",yl:"Yield",clr:"Clear & new calculation",u:"pcs",ok:"✅ All readings look OK",camok:"📷 Read from camera. Please verify with the machine screen.",prevask:"Enter previous shift counters manually.",q:"Do the counters start from 00?",qn:'If "No", you will enter previous shift counters manually.',yes:"Yes, from 00",no:"No, running",cancel:"Cancel",now:"Read now",pick:"Take photo",gal:"Upload photo",up:"🖼️ Upload photo to read",close:"Close",s_start:"Starting camera…",s_aim:"Point the camera at the monitor. It scans automatically…",s_load:"Loading reader (first time may take 10–20 sec)…",s_scan:"Scanning…",s_hold:"Found it, hold steady…",s_hard:"Hard to read. Move closer, hold steady, avoid glare.",s_noperm:"Camera did not start (allow permission). Use the Take photo button.",s_ocr:"Reader could not start. Turn on internet and try again.",s_none:"Nothing could be read. Try again.",s_img:"Reading photo…"},
-bn:{title:"শিফট ক্লোজিং রিপোর্ট- ব্লোয়িং",prev:"আগের শিফটের শেষ কাউন্টার",zero:"কাউন্টার 00 হলে টিক দিন✅",n1:"প্রিফর্ম সংখ্যা",n2:"ব্লো করা প্রিফর্ম সংখ্যা",n3:"ফিলার মেশিনে ঢোকা বোতল সংখ্যা",cur:"আমাদের শিফটের শেষ কাউন্টার",cam:"📷 ক্যামেরা দিয়ে কাউন্টার পড়ুন",exl:"বাড়তি কাউন্টার (ঐচ্ছিক, ৩টি কাউন্টারেই যুক্ত হবে)",exc:"অন্য সংখ্যা",res:"ফলাফল",r1:"ফিলারে ঢোকা ভালো বোতল",r2:"বোতল রিজেক্ট",r3:"প্রিফর্ম রিজেক্ট",r4:"মোট প্রিফর্ম ব্যবহার",yl:"ইল্ড (Yield)",clr:"সব মুছে নতুন হিসেব",u:"পিস",ok:"✅ সব রিডিং ঠিক আছে",camok:"📷 ক্যামেরা থেকে পড়া হয়েছে। মেশিনের স্ক্রিনের সাথে মিলিয়ে নিন।",prevask:"আগের শিফটের কাউন্টার নিজে লিখুন।",q:"কাউন্টার কি 00 থেকে শুরু হয়েছে?",qn:'"না" হলে আগের শিফটের কাউন্টার আপনি নিজে লিখবেন।',yes:"হ্যাঁ, 00 থেকে",no:"না, চলমান",cancel:"বাতিল",now:"এখনই পড়ুন",pick:"ছবি তুলুন",gal:"ছবি আপলোড",up:"🖼️ ছবি আপলোড করে পড়ুন",close:"বন্ধ",s_start:"ক্যামেরা চালু হচ্ছে…",s_aim:"মনিটরের দিকে ক্যামেরা তাক করুন, নিজে নিজে স্ক্যান করবে…",s_load:"রিডার লোড হচ্ছে (প্রথমবার ১০-২০ সেকেন্ড লাগতে পারে)…",s_scan:"স্ক্যান হচ্ছে…",s_hold:"পেয়েছি, স্থির ধরে রাখুন…",s_hard:"পড়তে সমস্যা হচ্ছে। কাছে ও স্থির ধরুন, আলোর ঝিলিক এড়ান।",s_noperm:"ক্যামেরা চালু হয়নি (অনুমতি দিন)। 'ছবি তুলুন' বাটন ব্যবহার করুন।",s_ocr:"রিডার চালু করা যায়নি। ইন্টারনেট চালু করে আবার চেষ্টা করুন।",s_none:"কিছু পড়া যায়নি, আবার চেষ্টা করুন।",s_img:"ছবি পড়া হচ্ছে…"}};
+var L={en:{title:"Shift Closing Report- Blowing",prev:"Previous shift last counters",zero:"Tick if counters start from 00✅",n1:"Preform quantity",n2:"Blowed preform quantity",n3:"Into filler machine bottle quantity",cur:"Our shift last counters",cam:"📷 Read counters with camera",exl:"Extra count (optional, added to all 3 counters)",exc:"Other number",res:"Result",r1:"Blowing Bottle",r2:"Bottle Reject",r3:"Preform Reject",r4:"Preform Used",yl:"Yield",clr:"Clear & new calculation",u:"pcs",ok:"✅ All readings look OK",camok:"📷 Read from camera. Please verify with the machine screen.",prevask:"Enter previous shift counters manually.",q:"Do the counters start from 00?",qn:'If "No", you will enter previous shift counters manually.',yes:"Yes, from 00",no:"No, running",cancel:"Cancel",verok:"✔ Matches Productivity (E/B), so Blowed is verified.",verbad:"Does not match Productivity (E/B). A number may be misread, check the machine.",now:"Read now",pick:"Take photo",gal:"Upload photo",up:"🖼️ Upload photo to read",close:"Close",s_start:"Starting camera…",s_aim:"Point the camera at the monitor. It scans automatically…",s_load:"Loading reader (first time may take 10–20 sec)…",s_scan:"Scanning…",s_hold:"Found it, hold steady…",s_hard:"Hard to read. Move closer, hold steady, avoid glare.",s_noperm:"Camera did not start (allow permission). Use the Take photo button.",s_ocr:"Reader could not start. Turn on internet and try again.",s_none:"Nothing could be read. Try again.",s_img:"Reading photo…"},
+bn:{title:"শিফট ক্লোজিং রিপোর্ট- ব্লোয়িং",prev:"আগের শিফটের শেষ কাউন্টার",zero:"কাউন্টার 00 হলে টিক দিন✅",n1:"প্রিফর্ম সংখ্যা",n2:"ব্লো করা প্রিফর্ম সংখ্যা",n3:"ফিলার মেশিনে ঢোকা বোতল সংখ্যা",cur:"আমাদের শিফটের শেষ কাউন্টার",cam:"📷 ক্যামেরা দিয়ে কাউন্টার পড়ুন",exl:"বাড়তি কাউন্টার (ঐচ্ছিক, ৩টি কাউন্টারেই যুক্ত হবে)",exc:"অন্য সংখ্যা",res:"ফলাফল",r1:"ফিলারে ঢোকা ভালো বোতল",r2:"বোতল রিজেক্ট",r3:"প্রিফর্ম রিজেক্ট",r4:"মোট প্রিফর্ম ব্যবহার",yl:"ইল্ড (Yield)",clr:"সব মুছে নতুন হিসেব",u:"পিস",ok:"✅ সব রিডিং ঠিক আছে",camok:"📷 ক্যামেরা থেকে পড়া হয়েছে। মেশিনের স্ক্রিনের সাথে মিলিয়ে নিন।",prevask:"আগের শিফটের কাউন্টার নিজে লিখুন।",q:"কাউন্টার কি 00 থেকে শুরু হয়েছে?",qn:'"না" হলে আগের শিফটের কাউন্টার আপনি নিজে লিখবেন।',yes:"হ্যাঁ, 00 থেকে",no:"না, চলমান",cancel:"বাতিল",verok:"✔ Productivity (E/B) এর সাথে মিলেছে, ব্লো করা সংখ্যা নিশ্চিত।",verbad:"Productivity (E/B) মেলেনি। কোনো সংখ্যা ভুল পড়া হতে পারে, মেশিনের সাথে মিলিয়ে নিন।",now:"এখনই পড়ুন",pick:"ছবি তুলুন",gal:"ছবি আপলোড",up:"🖼️ ছবি আপলোড করে পড়ুন",close:"বন্ধ",s_start:"ক্যামেরা চালু হচ্ছে…",s_aim:"মনিটরের দিকে ক্যামেরা তাক করুন, নিজে নিজে স্ক্যান করবে…",s_load:"রিডার লোড হচ্ছে (প্রথমবার ১০-২০ সেকেন্ড লাগতে পারে)…",s_scan:"স্ক্যান হচ্ছে…",s_hold:"পেয়েছি, স্থির ধরে রাখুন…",s_hard:"পড়তে সমস্যা হচ্ছে। কাছে ও স্থির ধরুন, আলোর ঝিলিক এড়ান।",s_noperm:"ক্যামেরা চালু হয়নি (অনুমতি দিন)। 'ছবি তুলুন' বাটন ব্যবহার করুন।",s_ocr:"রিডার চালু করা যায়নি। ইন্টারনেট চালু করে আবার চেষ্টা করুন।",s_none:"কিছু পড়া যায়নি, আবার চেষ্টা করুন।",s_img:"ছবি পড়া হচ্ছে…"}};
 function t(k){return L[lang][k]!=null?L[lang][k]:L.en[k]}
 function norm(s){return String(s).replace(/[০-৯]/g,function(d){return bn.indexOf(d)}).replace(/[^0-9.]/g,"")}
 function num(id){var v=norm($(id).value);return v===""?null:parseFloat(v)}
@@ -188,13 +188,56 @@ function calc(){
  $("good").textContent=fmt(d[2])+u;$("tot").textContent=fmt(d[0])+u;
  $("pw").textContent=fmt(pw)+u+" ("+fmt(pp,2)+"%)";$("bw").textContent=fmt(bw)+u+" ("+fmt(bp,2)+"%)";
 }
-var cam={stream:null,run:false,prev:null,w:null,fails:0,local:true},K=["c1","c2","c3"],lastDet=null;
-function parse(text){var r={};text.split(/\n/).forEach(function(L){var low=L.toLowerCase(),k=null;
- if(/bl[o0a]w|\(b\)/.test(low))k="c2";else if(/filler|into f/.test(low))k="c3";else if(/pref\w*\s*quan|\(a\)/.test(low))k="c1";
- if(!k||r[k])return;var tk=L.trim().split(/\s+/);
- for(var i=tk.length-1;i>=0;i--){var z=tk[i].replace(/[Oo]/g,"0").replace(/[lI|]/g,"1").replace(/S/g,"5").replace(/B/g,"8").replace(/[,.]/g,"");if(/^\d{4,8}$/.test(z)){r[k]=+z;break}}});return r}
+var cam={stream:null,run:false,prev:null,w:null,fails:0,local:true,roi:null},lastDet=null;
+/*PURE*/
+var K=["c1","c2","c3"],IDX={c1:0,c2:1,c3:6};
+function toks(L){var out=[];L.trim().split(/\s+/).forEach(function(tk){
+ var q=tk.replace(/^[|\[\]{}_~'"`:;,]+|[|\[\]{}_~'"`:;,]+$/g,"");
+ if(!q||!/[0-9]/.test(q)||!/^[0-9OolI|SB,.]+$/.test(q))return;
+ q=q.replace(/^[lI|](?=\d{3,}$)/,"");
+ var z=q.replace(/[Oo]/g,"0").replace(/[lI|]/g,"1").replace(/S/g,"5").replace(/B/g,"8").replace(/,/g,"");
+ if(/^\d+$/.test(z))out.push({i:true,v:+z,s:z});else if(/^\d+\.\d+$/.test(z))out.push({i:false,v:+z,s:z})});return out}
+function tsvRows(tsv){var by={},ord=[];
+ tsv.split("\n").forEach(function(r){var c=r.split("\t");if(c.length<12||c[0]!=="5")return;var t=c.slice(11).join(" ").trim();if(!t)return;
+  var key=c[2]+"."+c[3]+"."+c[4],x=+c[6],y=+c[7],w=+c[8],h=+c[9],o=by[key];
+  if(!o){o=by[key]={w:[],y0:y,y1:y+h};ord.push(o)}o.w.push({x:x,t:t});if(y<o.y0)o.y0=y;if(y+h>o.y1)o.y1=y+h});
+ ord.sort(function(a,b){return a.y0-b.y0});var rows=[];
+ ord.forEach(function(o){var q=rows[rows.length-1];
+  if(q){var ov=Math.min(q.y1,o.y1)-Math.max(q.y0,o.y0),mh=Math.min(q.y1-q.y0,o.y1-o.y0);if(mh>0&&ov>mh*0.5){q.w=q.w.concat(o.w);q.y0=Math.min(q.y0,o.y0);q.y1=Math.max(q.y1,o.y1);return}}
+  rows.push(o)});
+ return rows.map(function(o){o.w.sort(function(a,b){return a.x-b.x});o.t=o.w.map(function(w){return w.t}).join(" ");return o})}
+function parse(rows){var r={rows:{}},seq=[],P=null,E=null;
+ rows.forEach(function(o){var L=o.t,low=L.toLowerCase(),tk=toks(L);if(!tk.length)return;var last=tk[tk.length-1];
+  if(/productiv|e\s*\/\s*b/.test(low)||(!last.i&&/\.\d{3}$/.test(last.s)&&last.v<=100.5&&!/current|voltage/.test(low))){
+   var pv=last.i?last.v/1000:last.v;if(P==null&&pv>0&&pv<=100.5)P=pv;return}
+  if(!last.i)return;if(/\bmin\b|running/.test(low))return;
+  var k=null;
+  if(/[(\[]\s*[b8]\s*[)\]}]|bl[o0a]w|lowed/.test(low))k="c2";
+  else if(/ller\s*mach|machine\s*bott|into\s*fill|\binto\b.*quant/.test(low))k="c3";
+  else if(/[(\[]\s*[a4]\s*[)\]}]|pref\w*\s*qua/.test(low))k="c1";
+  seq.push({v:last.v,row:o});
+  if(k&&r[k]==null){r[k]=last.v;r.rows[k]=o}
+  if(E==null&&/[(\[]\s*e\s*[)\]}]|standard/.test(low))E=last.v});
+ var best=null,bs=-1;
+ for(var s=0;s+6<=seq.length;s++){var w=seq.slice(s,s+6),v=w.map(function(q){return q.v}),B=v[1];
+  if(!(v[0]>=B&&B>=v[4]&&v[4]>=v[5]&&B>0&&v[2]<=B*0.2&&v[3]<=B*0.2&&v[0]-v[5]<=v[0]*0.2))continue;
+  var sc=4;if(P!=null&&Math.abs(v[4]/B*100-P)<0.0011)sc+=6;
+  [0,1,5].forEach(function(ix,j){if(r[K[j]]===v[ix])sc++});
+  if(sc>bs){bs=sc;best=w}}
+ if(best){var v2=best.map(function(q){return q.v}),ver=P!=null&&Math.abs(v2[4]/v2[1]*100-P)<0.0011;
+  [0,1,5].forEach(function(ix,j){var k=K[j];if(ver||r[k]==null){r[k]=v2[ix];r.rows[k]=best[ix].row}});
+  if(ver||E==null)E=v2[4]}
+ r.chk=(P!=null&&E!=null&&r.c2>0)?Math.abs(E/r.c2*100-P)<0.0011:null;
+ return r}
 function good(r){return r.c1&&r.c2&&r.c3&&r.c1>=r.c2&&r.c2>=r.c3&&(r.c1-r.c3)<r.c1*0.2}
-function near(a,b){var dt=Math.abs(b.ts-a.ts)/1000,tol=20*dt+30;return K.every(function(k){return Math.abs(a[k]-b[k])<=tol})}
+function cnt(r){return K.filter(function(k){return r[k]!=null}).length}
+function mkRoi(r,c,fh){var pts=[];
+ K.forEach(function(k){var o=r.rows&&r.rows[k];if(o&&o.y0!=null)pts.push({i:IDX[k],y:c.oy+(o.y0+o.y1)/2/c.s,h:(o.y1-o.y0)/c.s})});
+ if(!pts.length)return null;pts.sort(function(a,b){return a.i-b.i});var p;
+ if(pts.length>1){var a=pts[0],b=pts[pts.length-1];p=(b.y-a.y)/(b.i-a.i)}else p=pts[0].h*1.85;
+ if(!(p>8))return null;var t=0;pts.forEach(function(q){t+=q.y-q.i*p});t/=pts.length;
+ return{y0:Math.max(0,t-1.4*p),y1:Math.min(fh,t+7.4*p)}}
+/*ENDPURE*/
 function showDet(r){lastDet=r;$("det").innerHTML=["n1","n2","n3"].map(function(n,i){var v=r[K[i]];return"<div><span>"+t(n)+"</span><b>"+(v!=null?fmt(v):"…")+"</b></div>"}).join("")}
 function loadOcr(){return new Promise(function(ok,no){if(window.Tesseract)return ok();var s=document.createElement("script");s.src="tesseract/tesseract.min.js";
  s.onload=ok;s.onerror=function(){cam.local=false;var s2=document.createElement("script");s2.src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js";s2.onload=ok;s2.onerror=no;document.head.appendChild(s2)};document.head.appendChild(s)})}
@@ -210,26 +253,52 @@ function flat(d,w,h){var n=w*h,v=new Uint8Array(n),S=8,gw=Math.ceil(w/S),gh=Math
  for(y=0;y<h;y++){gr=((y/S)|0)*gw;for(x=0;x<w;x++){i=y*w+x;p=i*4;var R=d[p],G=d[p+1],B=d[p+2];mx=R>G?(R>B?R:B):(G>B?G:B);v[i]=mx;var gi=gr+((x/S)|0);if(mx>g[gi])g[gi]=mx}}
  for(y=0;y<gh;y++)for(x=0;x<gw;x++){m=0;for(a=Math.max(0,y-2);a<=Math.min(gh-1,y+2);a++)for(b=Math.max(0,x-2);b<=Math.min(gw-1,x+2);b++){p=g[a*gw+b];if(p>m)m=p}g2[y*gw+x]=m}
  for(y=0;y<h;y++){gr=((y/S)|0)*gw;for(x=0;x<w;x++){i=y*w+x;var q=Math.round(v[i]*255/(g2[gr+((x/S)|0)]||1));if(q>255)q=255;p=i*4;d[p]=d[p+1]=d[p+2]=q;d[p+3]=255}}}
-function frame(src,sw,sh,mxw,fl){var s=Math.min(1,(mxw||960)/sw),w=Math.round(sw*s),h=Math.round(sh*s),c=document.createElement("canvas");c.width=w;c.height=h;var x=c.getContext("2d",{willReadFrequently:true});x.imageSmoothingQuality="high";x.drawImage(src,0,0,w,h);if(fl!==false){var im=x.getImageData(0,0,w,h);flat(im.data,w,h);x.putImageData(im,0,0)}return c}
-function cnt(r){return K.filter(function(k){return r[k]!=null}).length}
-async function readPhoto(src,w,h){var r=parse(await ocr(frame(src,w,h,1400,true)));if(cnt(r)<3){var r2=parse(await ocr(frame(src,w,h,1800,false)));K.forEach(function(k){if(r[k]==null&&r2[k]!=null)r[k]=r2[k]})}return r}
+function frame(src,sw,sh,mxw,fl,roi){var s=Math.min(1,(mxw||960)/sw),oy=0,hh=sh;
+ if(roi){oy=Math.max(0,Math.floor(roi.y0));hh=Math.min(sh,Math.ceil(roi.y1))-oy;if(hh<40){oy=0;hh=sh}}
+ var w=Math.round(sw*s),h=Math.round(hh*s),c=document.createElement("canvas");c.width=w;c.height=h;var x=c.getContext("2d",{willReadFrequently:true});x.imageSmoothingQuality="high";x.drawImage(src,0,oy,sw,hh,0,0,w,h);
+ if(fl!==false){var im=x.getImageData(0,0,w,h);flat(im.data,w,h);x.putImageData(im,0,0)}c.s=s;c.oy=oy;return c}
+function sc(r){return cnt(r)*2+(r.chk===true?3:0)-(r.chk===false?2:0)}
+async function ocrRows(c){var w=await getW(),d=(await w.recognize(c,{},{text:true,tsv:true})).data,rows=d.tsv?tsvRows(d.tsv):[];
+ if(!rows.length)rows=String(d.text||"").split("\n").map(function(t){return{t:t}});return rows}
+async function readPhoto(src,w,h){var T=[[1000,true],[1500,false],[1300,true]],best=null;
+ for(var i=0;i<T.length;i++){var r=parse(await ocrRows(frame(src,w,h,T[i][0],T[i][1])));
+  if(r.chk===true&&good(r))return r;
+  if(!best)best=r;else{var hi=sc(r)>sc(best)?r:best,lo=hi===r?best:r;K.forEach(function(k){if(hi[k]==null&&lo[k]!=null)hi[k]=lo[k]});best=hi}
+  if(cnt(best)===3&&best.chk!==false&&good(best))return best}
+ return best||{}}
+function sleep(ms){return new Promise(function(f){setTimeout(f,ms)})}
+function small(v){var c=cam.sc||(cam.sc=document.createElement("canvas"));c.width=64;c.height=Math.max(8,Math.round(64*v.videoHeight/v.videoWidth));
+ var x=c.getContext("2d",{willReadFrequently:true});x.drawImage(v,0,0,c.width,c.height);var d=x.getImageData(0,0,c.width,c.height).data,g=new Uint8Array(d.length/4);
+ for(var i=0;i<g.length;i++)g[i]=(d[i*4]+d[i*4+1]+d[i*4+2])/3;return g}
+function moved(a,b){if(!a||!b||a.length!==b.length)return 99;var z=0;for(var i=0;i<a.length;i++)z+=Math.abs(a[i]-b[i]);return z/a.length}
 async function ocr(cv){var w=await getW();return (await w.recognize(cv,{},{text:true})).data.text}
 function stopCam(){cam.run=false;if(cam.stream){cam.stream.getTracks().forEach(function(x){x.stop()});cam.stream=null}$("cam").classList.remove("on")}
 function accept(r){K.forEach(function(k){if(r[k]!=null)$(k).value=r[k]});var pe=!$("zero").checked&&!$("p1").value;stopCam();calc();
- $("camNote").innerHTML='<div class="msg ok">'+t("camok")+(pe?"<br>"+t("prevask"):"")+"</div>";if(pe)$("p1").focus()}
-async function loop(){cam.say=function(x){$("st").textContent=x};var cand={};cam.fails=0;$("st").textContent=cam.ready?t("s_aim"):t("s_load");
- while(cam.run){try{var v=$("vid");if(v.videoWidth){var ts=Date.now(),r=parse(await ocr(frame(v,v.videoWidth,v.videoHeight,960,true)));if(!cam.run)return;
-  var any=false;K.forEach(function(k){if(r[k]==null)return;any=true;var c=cand[k];if(c&&Math.abs(c.v-r[k])<=20*(ts-c.ts)/1000+30)cand[k]={v:r[k],ts:ts,n:c.n+1};else cand[k]={v:r[k],ts:ts,n:1}});
+ $("camNote").innerHTML='<div class="msg'+(r.chk===false?'':' ok')+'">'+t("camok")+(r.chk===true?"<br>"+t("verok"):r.chk===false?"<br>⚠ "+t("verbad"):"")+(pe?"<br>"+t("prevask"):"")+"</div>";if(pe)$("p1").focus()}
+async function loop(){cam.say=function(x){$("st").textContent=x};cam.roi=null;
+ var cand={},fails=0,skip=0,vi=0,bad=0,prevS=null,VAR=[[940,true],[1200,false],[1100,true]];
+ $("st").textContent=cam.ready?t("s_aim"):t("s_load");
+ while(cam.run){try{var v=$("vid");
+  if(!v.videoWidth){await sleep(100);continue}
+  var sm=small(v),mv=moved(prevS,sm);prevS=sm;
+  if(mv>7&&skip<10){skip++;await sleep(90);continue}
+  skip=0;
+  var R=cam.roi,vr=VAR[vi%VAR.length],c=frame(v,v.videoWidth,v.videoHeight,R?1100:vr[0],R?true:vr[1],R),ts=Date.now(),r=parse(await ocrRows(c));
+  if(!cam.run)return;
+  var n=cnt(r);cam.roi=n?mkRoi(r,c,v.videoHeight):null;
+  if(!n){vi++;$("st").textContent=++fails>6?t("s_hard"):t("s_scan");continue}
+  fails=0;
+  if(r.chk===true&&good(r)){showDet(r);accept(r);return}
+  if(r.chk===false&&++bad<4){vi++;showDet(r);$("st").textContent=t("s_hard");continue}
+  K.forEach(function(k){if(r[k]==null)return;var q=cand[k];if(q&&Math.abs(q.v-r[k])<=20*(ts-q.ts)/1000+30)cand[k]={v:r[k],ts:ts,n:q.n+1};else cand[k]={v:r[k],ts:ts,n:1}});
   K.forEach(function(k){if(cand[k]&&ts-cand[k].ts>8000)delete cand[k]});
   var m={};K.forEach(function(k){if(cand[k])m[k]=cand[k].v});showDet(m);
   var lk=K.filter(function(k){return cand[k]&&cand[k].n>=2});
   if(lk.length===3&&good(m)){accept(m);return}
   if(lk.length===3)cand={};
-  if(lk.length){cam.fails=0;$("st").textContent=t("s_hold")}
-  else if(any){cam.fails=0;$("st").textContent=t("s_scan")}
-  else $("st").textContent=++cam.fails>6?t("s_hard"):t("s_scan")}}
+  $("st").textContent=lk.length?t("s_hold"):t("s_scan")}
  catch(e){$("st").textContent=t("s_ocr")+" ["+(cam.lerr?cam.lerr+" / ":"")+String(e&&e.message||e).slice(0,60)+"]";cam.w=null;cam.run=false;return}
- await new Promise(function(f){setTimeout(f,30)})}}
+ await sleep(20)}}
 async function startCam(){cam.say=function(x){$("st").textContent=x};$("s1").hidden=true;$("s2").hidden=false;showDet({});$("st").textContent=t("s_start");
  try{cam.stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"},width:{ideal:1920}},audio:false});
   var v=$("vid");v.srcObject=cam.stream;await v.play();$("st").textContent=t("s_aim");cam.run=true;loop()}
